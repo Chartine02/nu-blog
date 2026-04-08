@@ -1,11 +1,7 @@
 source "https://rubygems.org"
 
-# Required for Ruby 4.0+ compatibility (these were removed from stdlib in Ruby 3.4/4.0)
-gem "csv"
-gem "bigdecimal"
-gem "mutex_m"
-gem "ostruct"
-gem "base64"
+# webrick is needed for `jekyll serve` in Ruby 3.0+ (removed from stdlib)
+gem "webrick"
 
 gem "github-pages", group: :jekyll_plugins
 

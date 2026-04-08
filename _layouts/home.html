@@ -1,0 +1,23 @@
+---
+layout: default
+---
+
+<section class="hero">
+  <span class="hero-label">Personal Blog</span>
+  <h1>Hey, I'm Noella.</h1>
+  <p>{{ site.description }}</p>
+</section>
+
+{{ content }}
+
+<section>
+  <p class="section-heading">Recent Posts</p>
+  <ul class="post-list">
+    {% for post in site.posts %}
+      <li class="post-item">
+        <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+        <span class="post-date">{{ post.date | date: "%b %-d, %Y" }}</span>
+      </li>
+    {% endfor %}
+  </ul>
+</section>
