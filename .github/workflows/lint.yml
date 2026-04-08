@@ -1,0 +1,33 @@
+name: Lint Markdown
+
+# Run on every pull request and on direct pushes to main
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+jobs:
+  markdownlint:
+    name: Check Markdown formatting
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install markdownlint-cli
+        run: npm install -g markdownlint-cli
+
+      # Lint all Markdown files; _site/ is the Jekyll build output — skip it
+      - name: Run markdownlint
+        run: |
+          markdownlint \
+            --config .markdownlint.yml \
+            --ignore _site \
+            "**/*.md"

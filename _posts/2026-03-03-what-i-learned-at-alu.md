@@ -15,6 +15,7 @@ Before ALU, I thought some people were just "good learners" and others weren't. 
 ALU demolished that belief. The curriculum here is deliberately hard and deliberately fast. You don't have time to wait until you "get it" — you have to actively build the skill of learning things you don't understand yet.
 
 In practice, that means:
+
 - Breaking problems into smaller questions you *can* answer
 - Knowing when to look something up vs. when to struggle productively
 - Asking for help before you've wasted hours going in circles

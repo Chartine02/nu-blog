@@ -1,0 +1,38 @@
+# markdownlint configuration
+# See: https://github.com/DavidAnson/markdownlint/blob/main/doc/Rules.md
+
+default: true
+
+# Allow arbitrary heading levels (e.g. jumping from H2 to H4 in posts)
+MD001: false
+
+# Line length — disable for prose-heavy blog posts
+MD013: false
+
+# Allow duplicate headings in different sections
+MD024: false
+
+# Allow bare URLs in posts
+MD034: false
+
+# Allow inline HTML (used in some posts for styling)
+MD033: false
+
+# Allow placeholder links like [View on GitHub](#)
+MD042: false
+
+# Table column style — disable; separator rows like |---|---| are valid GFM
+MD060: false
+
+# Require blank lines around headings
+MD022:
+  minimum_lines_above: 1
+  minimum_lines_below: 1
+
+# Unordered list style — require consistent dash markers
+MD004:
+  style: "dash"
+
+# Ordered list item prefix — use "ordered" numbering
+MD029:
+  style: "ordered"

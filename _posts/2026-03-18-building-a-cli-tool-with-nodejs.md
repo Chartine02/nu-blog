@@ -6,7 +6,7 @@ categories: [projects, nodejs]
 tags: [nodejs, cli, javascript, tutorial]
 ---
 
-Command-line tools are some of the most satisfying things to build. You create something useful, use it yourself, and can share it with others in a single `npm install -g`. 
+Command-line tools are some of the most satisfying things to build. You create something useful, use it yourself, and can share it with others in a single `npm install -g`.
 
 In this post I'll walk through how I built a simple task manager CLI in Node.js — from scratch, no framework.
 

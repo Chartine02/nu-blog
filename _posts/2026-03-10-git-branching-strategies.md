@@ -61,6 +61,7 @@ That's it. No `develop` branch, no release branches unless you need them.
 ## When to Use Git Flow
 
 Git Flow adds more branches (`develop`, `release/`, `hotfix/`) and is better suited for:
+
 - Products with scheduled versioned releases
 - Teams that need a clear staging-to-production pipeline
 
@@ -69,6 +70,7 @@ For most web apps and student projects, it's overkill.
 ## My Personal Setup
 
 For my projects I use a simplified version:
+
 - `main` — production, always green
 - `feature/*` — any new work
 - PRs required even when merging my own branches (forces me to review the diff before merging)
@@ -79,7 +81,7 @@ The PR-to-yourself habit sounds weird, but it's made me catch so many silly bugs
 
 Branching strategy only works if your commit messages are meaningful. I follow [Conventional Commits](https://www.conventionalcommits.org/):
 
-```
+```text
 feat: add dark mode toggle
 fix: resolve login redirect loop
 docs: update API reference

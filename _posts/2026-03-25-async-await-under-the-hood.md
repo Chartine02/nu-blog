@@ -56,6 +56,7 @@ This is where it gets interesting. JavaScript is single-threaded. So how does it
 The answer: the **Event Loop** and the **microtask queue**.
 
 When you `await` a Promise:
+
 1. The async function is suspended and its continuation is scheduled as a **microtask**.
 2. Control returns to the caller (and up the call stack).
 3. The event loop processes other work.

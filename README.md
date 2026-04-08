@@ -31,7 +31,7 @@ Then open [http://localhost:4000](http://localhost:4000) in your browser.
 
 ## Structure
 
-```
+```text
 ├── _config.yml       # Site configuration
 ├── _posts/           # Blog posts (YYYY-MM-DD-title.md)
 ├── index.md          # Home page
